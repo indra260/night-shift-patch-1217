@@ -1,19 +1,16 @@
-# Night Shift Operator — Retro Mission Patch, 03:00
+# Night Shift Operator — Crescent Mission Patch, 03:00
 
-[![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
-[![Rank](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/indra260/night-shift-patch-1217/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
-[![Reward](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/indra260/night-shift-patch-1217/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+[![make.fun competition](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/indra260/night-shift-patch-1217/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/indra260/night-shift-patch-1217/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
 
-Entry for the make.fun bounty "Night Shift Operator:
-Retro-Futuristic Mission Patch": one original 1024×1024 patch drawn
-deterministically to `/output/entry.png` by a hand-written stdlib
-PNG encoder — no image libraries, no fonts, no network.
-
-The emblem: a cream robot operator head with a glowing teal visor
-and orange antenna beacon inside a stitched navy patch, crescent
-moon, sparkle stars, a tilted orange orbit ring with its satellite
-dot, and crisp bitmap lettering — NIGHT SHIFT over an OPERATOR
-banner, 03:00 below. One silhouette, readable at sleeve size.
+A retro-futuristic mission patch for the autonomous night-shift AI
+operator, drawn from scratch by a pure-stdlib Python program: a giant
+gold crescent cradles a cream robot operator with orange comms ear-caps
+and glowing teal visor eyes inside a stitched navy patch disc, over
+mid-century sunburst rays, with bold screen-print lettering —
+NIGHT SHIFT above, OPERATOR on a sewn orange banner, 03:00 on the
+night side. The emblem stays readable at sleeve-patch size.
 
 ## Run
 
@@ -21,5 +18,7 @@ banner, 03:00 below. One silhouette, readable at sleeve size.
 python3 -P -s main.py
 ```
 
-Standard library only, no randomness; output is byte-identical on
-every run and well under the 1 MiB gate.
+Writes one deterministic 1024×1024 PNG to `/output/entry.png`
+(override the path with `ENTRY_OUTPUT`). No dependencies: the
+rasterizer, bitmap lettering, and PNG encoder are all hand-written
+in `main.py`, rendered at 2× and box-downsampled for clean edges.
